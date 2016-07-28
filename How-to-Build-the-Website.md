@@ -8,7 +8,7 @@ Forewarning: Jekyll is only officially supported on Mac and Linux.  It should wo
 
 ## 1. Getting the Code
 
-The website's code is hosted in a Git repository on [GitHub.com](https://github.com/).
+The website's code is hosted in a Git repository at [github.com](https://github.com/gpa-centex/gpa-centex.github.io).
 
 To download the code you will need to install [Git](https://git-scm.com/) on your computer.  GitHub has created a very useful [app](https://desktop.github.com/) to use Git on your desktop.  I highly recommend using it.
 
