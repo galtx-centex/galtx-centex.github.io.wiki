@@ -12,7 +12,7 @@ The website's code is hosted in a Git repository at [github.com](https://github.
 
 To download the code you will need to install [Git](https://git-scm.com/) on your computer.  GitHub has created a very useful [app](https://desktop.github.com/) to use Git on your desktop.  I highly recommend using it.
 
-If you have installed GitHub's desktop app, follow [these](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-to-github-desktop/) instructions.  If you have not installed GitHub's desktop app and want to use your computer's terminal instead, follow [these](https://help.github.com/articles/cloning-a-repository/#platform-windows) instructions for Windows and [these](https://help.github.com/articles/cloning-a-repository/#platform-mac) for Mac.
+If you have installed GitHub's desktop app, follow [these](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-to-github-desktop/) instructions.  If you have not installed GitHub's desktop app and want to use your computer's terminal instead, follow [these](https://help.github.com/articles/cloning-a-repository/#platform-mac) instructions for Mac and [these](https://help.github.com/articles/cloning-a-repository/#platform-windows) for Windows.
 
 ## 2. Installing Jekyll
 
