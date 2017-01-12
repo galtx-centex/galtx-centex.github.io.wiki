@@ -1,6 +1,6 @@
 # Info
 
-Our website uses [Jekyll](https://jekyllrb.com/) to build itself, then [GitHub Pages](https://pages.github.com) Uses the built site to serve it to the world :)
+Our website uses [Jekyll](https://jekyllrb.com/) to build itself, then [GitHub Pages](https://pages.github.com) Uses the generated site to serve it to the world :)
 
 Forewarning: Jekyll is only officially supported on Mac and Linux.  It should work on Windows, but is not guaranteed.
 
