@@ -30,10 +30,10 @@ Next, we'll use Bundler to install the rest of our website's packages.
 
 You'll need to know where in your computer you downloaded the code for this step.  I believe the GitHub desktop app can tell you where that is.
 
-Open your terminal again.  We are going to use the `cd` command to _Change Directories_ (go to a different folder) to the _directory_ (folder) where you downloaded the website code.  Use the command below as a guide, but replace `Documents/gpa-code/` with your code's downloaded location.
+Open your terminal again.  We are going to use the `cd` command to _Change Directories_ (go to a different folder) to the _directory_ (folder) where you downloaded the website code.  Use the command below as a guide, but replace `Documents/gpa-centex.github.io/` with your code's downloaded location.
 
 ```
-cd Documents/gpa-code/
+cd Documents/gpa-centex.github.io/
 ``` 
 
 After completing this command, run the below command.
@@ -46,7 +46,7 @@ This last command will download all the packages, including Jekyll, required to 
 
 ### Windows
 
-See this [post](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/) for now...
+See this [post](http://jekyll-windows.juthilo.com/) for now...
 
 ## 3. Building the Website
 
