@@ -46,8 +46,6 @@ This last command will download all the packages, including Jekyll, required to 
 
 ### Windows
 
-In progress...
-
 See this [post](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/) for now...
 
 ## 3. Building the Website
