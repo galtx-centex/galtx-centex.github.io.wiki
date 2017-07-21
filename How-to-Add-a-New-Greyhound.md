@@ -1,6 +1,6 @@
 Before we start.
 
-You should have [Git](https://git-scm.com/) installed on your machine, and the website's code [on your machine](https://github.com/gpa-centex/gpa-centex.github.io/wiki/How-to-Get-the-Code)
+You should have [Git](https://git-scm.com/) installed, and the website's code [on your machine](https://github.com/gpa-centex/gpa-centex.github.io/wiki/How-to-Get-the-Code)
 
 I'd also recommend installing an advanced text editor, like [Atom](https://atom.io/), [VS Code](https://code.visualstudio.com/), or [Spacemacs](http://spacemacs.org/), for editing files.
 For the purposes of this wiki, I'm assuming you are using Atom. 
@@ -19,7 +19,7 @@ The Greyhound's picture file is a normal image file that is simply a cute pictur
 
 It's size and shape do not matter (although keeping the image's max length at or under 1,024 pixels is preferable).
 
-All Greyhound picture files go in the `img`.
+All Greyhound picture files go in the `img` folder.
 
 ## The Thumbnail File
 
