@@ -6,14 +6,6 @@ Forewarning: Jekyll is only officially supported on Mac and Linux.  It should wo
 
 ## Mac/Linux
 
-### 1. Getting the Code
-
-The website's code is hosted in a Git repository at [github.com](https://github.com/gpa-centex/gpa-centex.github.io).
-
-To download the code you will need to install [Git](https://git-scm.com/) on your computer.  GitHub has created a very useful [app](https://desktop.github.com/) to use Git on your desktop.  I highly recommend using it.
-
-If you have installed GitHub's desktop app, follow [these](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-to-github-desktop/) instructions.  If you have not installed GitHub's desktop app and want to use your computer's terminal instead, follow [these](https://help.github.com/articles/cloning-a-repository/#platform-mac) instructions for Mac and [these](https://help.github.com/articles/cloning-a-repository/#platform-windows) for Windows.
-
 ### 2. Installing Jekyll
 
 As mentioned above, our site is built with a program called Jekyll.  Before installing Jekyll, you'll need to install a program called [Bundler](http://bundler.io/).  Bundler is a program to keep track of all the packages needed to build the website.
