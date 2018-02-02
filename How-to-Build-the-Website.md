@@ -4,13 +4,67 @@ Forewarning: Jekyll is only officially supported on Mac and Linux.  It should wo
 
 # How to Build the Website
 
-## Mac/Linux
+## Mac
+
+### 1. Prerequisites
+
+There are a few developer programs you should install on your computer before attempting to build the website.
+
+1. [Homebrew](https://brew.sh)
+
+    Homebrew is a package manager for Mac computers and makes installing these developer programs much easier.
+    To install Homebrew copy and paste the command below into your [terminal](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and press enter.
+
+    ```sh
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+
+2. Build Tools
+
+    There are a few build tools that you will need, and are most likely already installed, so first you should check if you have them.  Copy and paste each of the following commands into your open terminal, each command should run and display some numbers, and should not display the text `command not found`
+
+    Ruby
+    ```sh
+    ruby -v
+    ```
+    ```sh
+    gem -v
+    ```
+    If either of these commands fail, copy and paste the command directly below into your open terminal and wait for the Ruby program to install
+    ```sh
+    brew install ruby
+    ```
+
+    GCC and Make
+    ```sh
+    gcc -v
+    ```
+    ```sh
+    g++ -v
+    ```
+    ```sh
+    make -v
+    ```
+    If any of those commands fail, copy and paste the command directly below into your open terminal and wait for the GCC and Make programs to install
+    ```sh
+    xcode-select --install
+    ```
+
+3. Rake
+
+    Rake is a program to help build and run the Jekyll code.
+
+    ```sh
+    gem install rake
+    ```
+
+You should now have everything you need to get started!
 
 ### 2. Installing Jekyll
 
 As mentioned above, our site is built with a program called Jekyll.  Before installing Jekyll, you'll need to install a program called [Bundler](http://bundler.io/).  Bundler is a program to keep track of all the packages needed to build the website.
 
-To install Bundler, open your [terminal](http://www.macworld.co.uk/feature/mac-software/get-more-out-of-os-x-terminal-3608274/), copy and paste the commands below verbatim into your terminal window, and press Enter.
+To install Bundler, open your terminal again, copy and paste the commands below verbatim into your terminal window, and press Enter.
 
 ```
 gem install bundler
@@ -41,7 +95,7 @@ Open your terminal again, use the `cd` command again to change directories to th
 Then run the below command
 
 ```
-bundle exec jekyll serve
+rake server
 ```
 
 Some text will show up in the terminal, and in that text a URL that looks like this `http://127.0.0.1:4000/`
@@ -54,7 +108,9 @@ When you close your terminal, the website will stop running :)
 
 ## Windows
 
-See this [post](http://jekyll-windows.juthilo.com/) for now...
+The Jekyll website provides some documentation for install Jekyll on Windows.
+
+See [here](https://jekyllrb.com/docs/windows/)
 
 ## Questions?
 
