@@ -2,6 +2,8 @@ Our website uses [Jekyll](https://jekyllrb.com/) to build itself, then [GitHub P
 
 Forewarning: Jekyll is only officially supported on Mac and Linux.  It should work on Windows, but is not guaranteed.
 
+If you have not downloaded the website code yet, follow [these instructions](https://github.com/gpa-centex/gpa-centex.github.io/wiki/How-to-Get-the-Code) before continuing.
+
 # How to Build the Website
 
 ## Mac
