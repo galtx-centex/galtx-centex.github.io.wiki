@@ -52,14 +52,6 @@ There are a few developer programs you should install on your computer before at
     xcode-select --install
     ```
 
-3. Rake
-
-    Rake is a program to help build and run the Jekyll code.
-
-    ```sh
-    gem install rake
-    ```
-
 You should now have everything you need to get started!
 
 ### 2. Installing Jekyll
@@ -97,7 +89,7 @@ Open your terminal again, use the `cd` command again to change directories to th
 Then run the below command
 
 ```
-rake server
+bundle exec jekyll server
 ```
 
 Some text will show up in the terminal, and in that text a URL that looks like this `http://127.0.0.1:4000/`
