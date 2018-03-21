@@ -36,6 +36,6 @@ cats: yes
 
 After entering the Greyhound's bio, scroll down to the bottom of the page.  There should be a section called "Commit Changes".  Change the option in that section from "Commit directly to the source branch." to "Create a new branch for this commit and start a pull request.", then press the "Propose file change" button.
 
-GitHub help instructions [here](https://help.github.com/articles/editing-files-in-another-user-s-repository/).
+GitHub help instructions [here](https://help.github.com/articles/editing-files-in-your-repository/).
 
 Done!
