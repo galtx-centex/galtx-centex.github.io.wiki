@@ -3,13 +3,13 @@
 From the repository's home [page](https://github.com/gpa-centex/gpa-centex.github.io) open the link to the `_greyhounds` folder, or click this [link](https://github.com/gpa-centex/gpa-centex.github.io/tree/source/_greyhounds).
 
 Each Greyhound has a `.md` file in this folder with their name, e.g. Abby's file is `abby.md`.
-Find and open the file.
+Find and open the file for the Greyhound.
 
 You can also use GitHub's file search feature by clicking the "Find File" button from the repository's home page, or by clicking this [link](https://github.com/gpa-centex/gpa-centex.github.io/find/source), and typing the Greyhound's name in the search bar.
 
 # Edit the Greyhound's file
 
-Once the Greyhound's file has been opened, find and click the pencil icon.
+Once the Greyhound's file has been opened, find and click the pencil icon to edit the file.
 
 GitHub help instructions [here](https://help.github.com/articles/editing-files-in-your-repository/).
 
