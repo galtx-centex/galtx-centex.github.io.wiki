@@ -11,7 +11,7 @@ You can also use GitHub's file search feature by clicking the "Find File" button
 
 Once the Greyhound's file has been opened, find and click the pencil icon to edit the file.
 
-GitHub help instructions [here](https://help.github.com/articles/editing-files-in-your-repository/).
+GitHub help instructions [here](https://help.github.com/articles/editing-files-in-another-user-s-repository/).
 
 Type or paste the Greyhound's bio under the file's existing block of text.
 
