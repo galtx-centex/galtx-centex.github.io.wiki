@@ -108,4 +108,4 @@ See [here](https://jekyllrb.com/docs/windows/)
 
 ## Questions?
 
-Feel free to email the website admin at website@gpa-centex.org
+Feel free to email the website admin at website@galtx-centex.org
