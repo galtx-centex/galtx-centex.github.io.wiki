@@ -26,8 +26,6 @@ Drag the greyhound's photo onto the page. Rename the photo using the greyhound's
 uploads/ricky.jpg
 ```
 
-JPG, JPEG, PNG, GIF, WEBP, and HEIC files are supported.
-
 # Commit the upload
 
 Scroll down to the _Commit changes_ section.
@@ -40,23 +38,17 @@ Upload Ricky photo
 
 Commit the upload to the main branch.
 
-# Run the photo workflow
+# Wait for the photo workflow
 
-Go to the [Add Greyhound Photos](https://github.com/galtx-centex/galtx-centex.github.io/actions/workflows/add-greyhound-photos.yml) workflow.
+Committing a change to the `uploads` folder on the main branch automatically starts the [Add Greyhound Photos](https://github.com/galtx-centex/galtx-centex.github.io/actions/workflows/add-greyhound-photos.yml) workflow.
 
-Click the _Run workflow_ button.
+The workflow processes every supported photo in the `uploads` folder. For each photo, it will:
 
-Enter the greyhound's ID name in the _name_ field.
-
-Enter the uploaded photo path in the _photo_ field, for example:
-
-```text
-uploads/ricky.jpg
-```
-
-Click the green _Run workflow_ button.
-
-The workflow will resize the photo, create the thumbnail, update the greyhound's website record, and remove the uploaded file from the `uploads` folder.
+1. Resize and move the photo to the `img` folder.
+1. Create a thumbnail in the `img/thm` folder.
+1. Update the greyhound's website record to use the photo.
+1. Remove the original file from the `uploads` folder.
+1. Commit and push those changes to the main branch.
 
 # Check the website
 
